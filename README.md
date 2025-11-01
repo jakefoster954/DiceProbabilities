@@ -11,3 +11,7 @@ Currently compares:
 - disadvantage 3d10
 - advantage 2d100
 - advantage 3d10
+
+![Probability graph](assets/graph.png "Probability Graph")
+
+![Probability variance](assets/graph2.png "Probability Variance")
